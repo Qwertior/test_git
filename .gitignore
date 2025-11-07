@@ -1,0 +1,33 @@
+# 创建基础 .gitignore
+cat > .gitignore << EOF
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+*.exe
+
+# Environment
+.env
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+*.obj
+*.pdb
+*.ilk
+*.exe
+vc140.pdb
